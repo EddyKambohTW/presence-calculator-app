@@ -1,0 +1,32 @@
+{
+  "name": "Calculateur de présence Canada",
+  "short_name": "Présence",
+  "description": "Suivez vos jours de présence au Canada pour la résidence permanente et la citoyenneté. Outil de planification, sans compte.",
+  "lang": "fr-CA",
+  "start_url": "/presence-calculator-app/",
+  "scope": "/presence-calculator-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#C8102E",
+  "theme_color": "#C8102E",
+  "icons": [
+    {
+      "src": "/presence-calculator-app/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/presence-calculator-app/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/presence-calculator-app/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
